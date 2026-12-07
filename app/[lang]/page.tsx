@@ -11,7 +11,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { SupportSection } from "@/components/support/SupportSection";
 import { Lang } from "@/models/enums";
 import { GITHUB_ORG } from "@/lib/constants";
-import { ArrowRight, Github, Linkedin } from "lucide-react";
+import { ArrowRight, Github, Linkedin, Route } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -88,14 +88,14 @@ const ProjectsPage = async ({ params }: Props) => {
                     >
                       <Linkedin aria-hidden className="h-[45%] w-[45%]" />
                     </a>
-                    {/* "CV" with the arrow below, in a square like the LinkedIn and GitHub tiles */}
+                    {/* Career path icon with the arrow below, in a square like the LinkedIn and GitHub tiles */}
                     <Link
                       href={`/${lang}/cv`}
                       aria-label={dict.viewCv}
                       title={dict.viewCv}
-                      className="group flex h-16 w-16 flex-col items-center justify-center rounded-[22%] border border-border font-mono text-base leading-none font-bold text-foreground transition-[color,border-color,transform] hover:-translate-y-0.5 hover:border-primary hover:text-primary sm:h-18 sm:w-18"
+                      className="group flex h-16 w-16 flex-col items-center justify-center rounded-[22%] border border-border text-foreground transition-[color,border-color,transform] hover:-translate-y-0.5 hover:border-primary hover:text-primary sm:h-18 sm:w-18"
                     >
-                      CV
+                      <Route aria-hidden className="h-5 w-5" />
                       <ArrowRight
                         aria-hidden
                         className="mt-1 h-5 w-5 transition-transform group-hover:translate-x-0.5"

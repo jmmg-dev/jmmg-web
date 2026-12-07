@@ -11,6 +11,7 @@ import {
   Mail,
   Pause,
   Play,
+  Route,
   Check,
   SendHorizontal,
   Sparkles,
@@ -704,9 +705,7 @@ export const HeroCarousel = ({
               title={dict.cv}
               className="hero-icon hero-icon-sm"
             >
-              <span aria-hidden className="text-xs font-bold tracking-wide">
-                CV
-              </span>
+              <Route aria-hidden className="h-4 w-4" />
             </Link>
             <a
               href={`mailto:${email}`}

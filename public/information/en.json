@@ -11,8 +11,7 @@
   },
   "info": {
     "hero": {
-      "frontEndArchitect": "Solution Architect",
-      "onlyFullRemote": "Only full-remote"
+      "frontEndArchitect": "Solution Architect"
     },
     "career": "Career",
     "degrees": "Degrees",
@@ -176,7 +175,7 @@
     "visit": "Visit site",
     "code": "GitHub",
     "comingSoon": "Coming soon",
-    "viewCv": "View my CV",
+    "viewCv": "Career",
     "cvTitle": "CV",
     "discover": "Discover",
     "showcase": "Featured projects",
@@ -192,7 +191,7 @@
     },
     "linkedin": "LinkedIn",
     "email": "Send me an email",
-    "cv": "View my CV",
+    "cv": "Career",
     "scroll": "Skip to content",
     "ux": {
       "title": "UX / UI",

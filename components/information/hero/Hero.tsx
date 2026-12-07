@@ -2,7 +2,6 @@
 import { PersonalInfo } from "@/models/interfaces";
 import { InformationDict } from "@/models/types";
 import {
-  AlertTriangle,
   // Calendar is the date of birth icon, hidden for now (see below)
   // Calendar,
   Download,
@@ -120,12 +119,6 @@ export const Hero = async ({
                 <Linkedin className="h-4 w-4" />
                 <span className="text-sm font-medium">LinkedIn</span>
               </a>
-            </div>
-            <div className="flex items-center gap-2 text-primary dark:text-white">
-              <AlertTriangle className="h-4 w-4" />
-              <span className="text-sm font-medium">
-                {dict.hero.onlyFullRemote}
-              </span>
             </div>
           </div>
         </div>

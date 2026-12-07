@@ -63,7 +63,6 @@ export interface NotFoundLabels {
 export interface InfoLabels {
   hero: {
     frontEndArchitect: string;
-    onlyFullRemote: string;
   };
   career: string;
   degrees: string;

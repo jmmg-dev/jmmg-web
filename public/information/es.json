@@ -11,8 +11,7 @@
   },
   "info": {
     "hero": {
-      "frontEndArchitect": "Solution Architect",
-      "onlyFullRemote": "Solo Teletrabajo"
+      "frontEndArchitect": "Solution Architect"
     },
     "career": "Carrera",
     "degrees": "Estudios",
@@ -176,7 +175,7 @@
     "visit": "Ver web",
     "code": "GitHub",
     "comingSoon": "Próximamente",
-    "viewCv": "Ver mi CV",
+    "viewCv": "Trayectoria",
     "cvTitle": "CV",
     "discover": "Descubrir",
     "showcase": "Proyectos destacados",
@@ -192,7 +191,7 @@
     },
     "linkedin": "LinkedIn",
     "email": "Escríbeme un correo",
-    "cv": "Ver mi CV",
+    "cv": "Trayectoria",
     "scroll": "Ir al contenido",
     "ux": {
       "title": "UX / UI",
