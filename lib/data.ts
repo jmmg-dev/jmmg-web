@@ -171,8 +171,8 @@ export const experiences = [
     startDate: "06/2026",
     endDate: null,
     role: {
-      en: "Front End Architect",
-      es: "Arquitecto Front End",
+      en: "Solution Architect",
+      es: "Solution Architect",
     },
     description: {
       en: "Leadership of the Front End architecture, including its documentation, technical support for the development team, and mentoring.",

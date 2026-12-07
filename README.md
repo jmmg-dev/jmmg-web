@@ -1,6 +1,6 @@
 # JMMG.dev
 
-Personal portfolio of Juan Manuel Muñoz González, Front End Architect. A bilingual Next.js site with a full-screen animated showcase, a catalog of personal projects and an online CV.
+Personal portfolio of Juan Manuel Muñoz González, Solution Architect. A bilingual Next.js site with a full-screen animated showcase, a catalog of personal projects and an online CV.
 
 Live site: [jmmg.dev](https://jmmg.dev)
 

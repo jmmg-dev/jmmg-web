@@ -11,7 +11,7 @@
   },
   "info": {
     "hero": {
-      "frontEndArchitect": "Front End Architect",
+      "frontEndArchitect": "Solution Architect",
       "onlyFullRemote": "Only full-remote"
     },
     "career": "Career",
@@ -85,7 +85,7 @@
     "country": "Spain",
     "urlIn": "https://www.linkedin.com/in/juan-manuel-mu%C3%B1oz-gonz%C3%A1lez/",
     "email": "jmmugoz@gmail.com",
-    "position": "Front End Architect",
+    "position": "Solution Architect",
     "hobbies": [
       {
         "label": "Dogs",
@@ -172,7 +172,7 @@
   "projects": {
     "eyebrow": "Side projects",
     "title": "Things I design and build",
-    "intro": "Although I specialise in architecture, I see myself as a multidisciplinary profile, able to build any application from scratch. I believe that, with AI, this is the profile companies will need in the future. For confidentiality reasons I can't show the work I've done for other companies here, but here are some of the projects I build for the developer community.",
+    "intro": "I am a Solution Architect with a multidisciplinary profile spanning architecture, development, UX/UI and AI. I believe this profile is especially valuable in a context where AI makes code generation easier but does not replace the judgement needed to decide what to build and how. For confidentiality reasons I cannot show the work I have done for other companies here, but I can share some of the projects I develop for the software development community.",
     "visit": "Visit site",
     "code": "GitHub",
     "comingSoon": "Coming soon",
@@ -188,7 +188,7 @@
     "subtitle": "Passion for dev",
     "architecture": {
       "title": "Architecture",
-      "description": "Extensive experience in software architecture, including designing architectures from scratch. I have worked for major companies such as Repsol, Vodafone, Banco Santander and HBX Group. My architectures stand out for their scalability, reliability, performance and short development times, backed by more than 20 years of experience in the software world."
+      "description": "I design complete software solutions, from front end architecture to its integration with the back end, infrastructure and AI. Over more than 20 years I have worked for organisations such as Repsol, Vodafone, Banco Santander and HBX Group, with architectures focused on scalability, reliability, performance and development efficiency."
     },
     "linkedin": "LinkedIn",
     "email": "Send me an email",
@@ -198,27 +198,27 @@
       "title": "UX / UI",
       "intuitive": "Intuitive interfaces",
       "attractive": "Attractive designs",
-      "description": "I have worked on projects with no UX/UI department, which, together with my passion for design, has given me deep knowledge in this field. I design intuitive, attractive interfaces following Jakob Nielsen's usability principles, and I have extensive experience creating design systems."
+      "description": "My experience on projects without a UX/UI department, combined with my interest in design, has given me a solid understanding of this discipline. I design intuitive interfaces based on Jakob Nielsen's usability principles and have extensive experience building design systems."
     },
     "dev": {
       "title": "Dev",
-      "description": "I enjoy working closely with development teams and, on some projects, I have taken on their technical leadership on top of the architect role. This keeps me up to date with the latest development tools and lets me weigh, from the inside, the pros and cons of each architecture."
+      "description": "I work alongside development teams and, on many projects, I have also taken on their technical leadership. Remaining active in development gives me first-hand knowledge of current tools and allows me to assess, with sound judgement, the advantages and drawbacks of each architectural decision."
     },
     "ai": {
       "title": "AI",
-      "description": "I master AI and have extensive experience using it. This has helped me grow as a professional and multiply my productivity: by making the most of its potential, I now develop in a few days what used to take me months."
+      "description": "I bring AI into both the product and the development process: agents, integration through MCP and locally run models, assessing in each case where it adds real value. In day-to-day work, I use it to increase teams' delivery capacity without compromising quality."
     }
   },
   "seo": {
     "siteName": "JMMG.dev",
-    "imageAlt": "JMMG.dev · Juan Manuel Muñoz González, Front End Architect",
+    "imageAlt": "JMMG.dev · Juan Manuel Muñoz González, Solution Architect",
     "home": {
-      "title": "Juan Manuel Muñoz González | Front End Architect",
-      "description": "Portfolio of Juan Manuel Muñoz González, Front End Architect: scalable, reliable, high-performance architectures, hands-on development, UX/UI and AI."
+      "title": "Juan Manuel Muñoz González | Solution Architect · Web platforms, UX & AI",
+      "description": "Solution Architect with 20+ years in software. I design end-to-end web solutions: architecture, micro-frontends, UX/UI, back end and AI integration."
     },
     "cv": {
-      "title": "CV | Juan Manuel Muñoz González, Front End Architect",
-      "description": "CV of Juan Manuel Muñoz González, Front End Architect with 20+ years in software: experience at Repsol, Vodafone, Banco Santander and HBX Group."
+      "title": "CV | Juan Manuel Muñoz González, Solution Architect",
+      "description": "CV of Juan Manuel Muñoz González, Solution Architect with 20+ years in software: experience at Repsol, Vodafone, Banco Santander and HBX Group."
     }
   }
 }

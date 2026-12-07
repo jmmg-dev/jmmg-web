@@ -96,8 +96,8 @@ export const PROJECTS: Project[] = [
       es: "Posiblemente, el kit de desarrollo más completo de la web",
     },
     description: {
-      en: "kitforweb is an online tool that brings together the utilities any developer needs in their day-to-day work. It runs entirely in your browser, so everything you process with it stays on your machine and is kept safe.",
-      es: "kitforweb es una herramienta online que reúne las utilidades que cualquier desarrollador necesita en su día a día. Se ejecuta por completo en tu navegador, así que todo lo que proceses en ella se queda en tu equipo y está a salvo.",
+      en: "kitforweb brings together, in a single tool, the utilities most commonly used in web development, such as JSON formatting, JWT decoding, regular expression testing, CSS generation and Mermaid diagrams. All processing takes place in the browser, without sending data to any server, which keeps the information you work with private.",
+      es: "kitforweb reúne en una única herramienta las utilidades más habituales en el desarrollo web, como el formateo de JSON, la decodificación de JWT, la validación de expresiones regulares, la generación de CSS o la creación de diagramas Mermaid. Todo el procesamiento se realiza en el navegador, sin enviar datos a ningún servidor, lo que garantiza la privacidad de la información con la que se trabaja.",
     },
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui"],
     theme: {
@@ -142,8 +142,8 @@ export const PROJECTS: Project[] = [
       es: "Aprende jugando con RxJS",
     },
     description: {
-      en: "Play RxJS is an interactive, visual documentation where, through editable examples, you can see in real time how each RxJS feature works.",
-      es: "Play RxJS es una documentación interactiva y visual en la que, a través de ejemplos editables, podrás comprobar en tiempo real cómo funciona cada una de las características de RxJS.",
+      en: "Play RxJS is an interactive documentation that covers RxJS progressively, from its core concepts to Subjects and their use in real-world scenarios. It includes 152 operators, organised by category and accompanied by examples that can be edited and run in real time, making it possible to observe each operator's behaviour directly.",
+      es: "Play RxJS es una documentación interactiva que recorre RxJS de forma progresiva, desde sus conceptos fundamentales hasta los Subjects y su aplicación en casos reales. Incluye 152 operadores, organizados por categorías y acompañados de ejemplos que pueden modificarse y ejecutarse en tiempo real, lo que permite observar de forma directa el comportamiento de cada uno.",
     },
     stack: ["Angular", "RxJS", "TypeScript"],
     theme: {
@@ -190,8 +190,8 @@ export const PROJECTS: Project[] = [
       es: "Aprende layouts en CSS experimentando con ellos",
     },
     description: {
-      en: "CSS Layout Lab is an interactive lab to master CSS layouts, from block and inline to more complex features such as flexbox and grid. You can quickly and intuitively see how each one works by editing the code or using the selectors in the examples.",
-      es: "CSS Layout Lab es un laboratorio interactivo para dominar los layouts en CSS, desde block e inline hasta características más complejas como flexbox o grid. Podrás ver de forma rápida e intuitiva cómo funciona cada una, modificando el código o usando los selectores de los ejemplos.",
+      en: "CSS Layout Lab is an interactive environment for studying CSS layout models, from the normal flow of block and inline elements to flexbox and grid. By editing the code or adjusting properties through selectors, you can see in real time how each change affects the arrangement of elements, which makes it easier to understand the principles behind each model.",
+      es: "CSS Layout Lab es un entorno interactivo para el estudio de los modelos de layout en CSS, desde el flujo normal de los elementos block e inline hasta flexbox y grid. Al modificar el código o las propiedades mediante selectores, se puede observar en tiempo real cómo afecta cada cambio a la distribución de los elementos, lo que facilita comprender los principios en los que se basa cada modelo.",
     },
     stack: ["Next.js", "TypeScript", "CSS Grid", "Flexbox"],
     theme: {
