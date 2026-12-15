@@ -51,6 +51,12 @@ export interface ProjectLogo {
   icon: { src: string; crop?: boolean };
 }
 
+/** MCP server of the project, to use it from an AI assistant. */
+export interface ProjectMcp {
+  /** Short description (about three lines). */
+  text: Localized;
+}
+
 export interface Project {
   id: string;
   name: string;
@@ -66,6 +72,8 @@ export interface Project {
   /** Long mobile capture, for the phone scroll. */
   mobile: string;
   logo: ProjectLogo;
+  /** Its page with the installation steps is `<url>/<lang>/mcp`. */
+  mcp?: ProjectMcp;
 }
 
 const MONO = "var(--font-p-jetbrains), ui-monospace, monospace";
@@ -142,8 +150,8 @@ export const PROJECTS: Project[] = [
       es: "Aprende jugando con RxJS",
     },
     description: {
-      en: "Play RxJS is an interactive documentation that covers RxJS progressively, from its core concepts to Subjects and their use in real-world scenarios. It includes 152 operators, organised by category and accompanied by examples that can be edited and run in real time, making it possible to observe each operator's behaviour directly.",
-      es: "Play RxJS es una documentación interactiva que recorre RxJS de forma progresiva, desde sus conceptos fundamentales hasta los Subjects y su aplicación en casos reales. Incluye 152 operadores, organizados por categorías y acompañados de ejemplos que pueden modificarse y ejecutarse en tiempo real, lo que permite observar de forma directa el comportamiento de cada uno.",
+      en: "Play RxJS is an interactive documentation that covers RxJS progressively, from its core concepts to Subjects and their use in real-world scenarios. It includes 152 live examples, organised by category, that can be edited and run in real time, making it possible to observe each operator's behaviour directly.",
+      es: "Play RxJS es una documentación interactiva que recorre RxJS de forma progresiva, desde sus conceptos fundamentales hasta los Subjects y su aplicación en casos reales. Incluye 152 ejemplos en vivo, organizados por categorías, que pueden modificarse y ejecutarse en tiempo real, lo que permite observar de forma directa el comportamiento de cada operador.",
     },
     stack: ["Angular", "RxJS", "TypeScript"],
     theme: {
@@ -171,6 +179,12 @@ export const PROJECTS: Project[] = [
       buttonRadius: "999px",
     },
     ...fromManifest(playrxjsCaptures),
+    mcp: {
+      text: {
+        en: "Play RxJS has its own MCP server: connect it to Claude, Cursor or VS Code and your assistant will suggest the right operators, review your RxJS code and show you every example in the playground before you apply it.",
+        es: "Play RxJS tiene su propio servidor MCP: conéctalo a Claude, Cursor o VS Code y tu asistente te sugerirá los operadores adecuados, revisará tu código RxJS y te enseñará cada ejemplo en el playground antes de aplicarlo.",
+      },
+    },
     logo: {
       wordmark: {
         src: "/images/logos/playrxjs/logo-play-rxjs.svg",
@@ -219,6 +233,12 @@ export const PROJECTS: Project[] = [
       buttonRadius: "999px",
     },
     ...fromManifest(cssLayoutLabCaptures),
+    mcp: {
+      text: {
+        en: "CSS Layout Lab has its own MCP server: connect it to Claude, Cursor or VS Code and your assistant will solve your layouts, review your CSS and show you the result in the playground before you apply it to your code.",
+        es: "CSS Layout Lab tiene su propio servidor MCP: conéctalo a Claude, Cursor o VS Code y tu asistente resolverá tus layouts, revisará tu CSS y te enseñará el resultado en el playground antes de aplicarlo en tu código.",
+      },
+    },
     logo: {
       wordmark: {
         src: "/images/logos/css-layout-lab/css-layout-lab.svg",

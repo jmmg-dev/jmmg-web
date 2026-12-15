@@ -1,4 +1,5 @@
 import { GITHUB_ORG, SITE_URL } from "@/lib/constants";
+import { PROJECTS } from "@/lib/projects";
 import { Lang } from "@/models/enums";
 import type { Information, PageSeo } from "@/models/interfaces";
 import type { Metadata } from "next";
@@ -96,10 +97,52 @@ const person = (data: Information) => ({
     "AI integration",
     "LLM agents",
     "Model Context Protocol",
+    "MCP servers",
   ],
 });
 
-/** Home page: the website and its author */
+/**
+ * The projects of the catalog as web applications by the author and, for those that have
+ * one, their MCP server (to use them from an AI assistant) as a part of the application.
+ */
+const projectNodes = (lang: Lang) =>
+  PROJECTS.filter((p) => p.url).flatMap((p) => {
+    const appId = `${p.url}/#app`;
+    const app = {
+      "@type": "WebApplication",
+      "@id": appId,
+      name: p.name,
+      url: p.url,
+      description: p.description[lang],
+      applicationCategory: "DeveloperApplication",
+      operatingSystem: "Any",
+      isAccessibleForFree: true,
+      author: { "@id": PERSON_ID },
+      ...(p.repo ? { sameAs: [p.repo] } : {}),
+    };
+    if (!p.mcp) return [app];
+    return [
+      { ...app, hasPart: { "@id": `${p.url}/#mcp` } },
+      {
+        "@type": "SoftwareApplication",
+        "@id": `${p.url}/#mcp`,
+        name: `${p.name} MCP server`,
+        alternateName: `${p.name} Model Context Protocol server`,
+        url: `${p.url}/${lang}/mcp`,
+        description: p.mcp.text[lang],
+        applicationCategory: "DeveloperApplication",
+        applicationSubCategory: "MCP server",
+        operatingSystem: "Any",
+        isAccessibleForFree: true,
+        keywords:
+          "MCP, Model Context Protocol, AI assistant, Claude, Cursor, VS Code",
+        isPartOf: { "@id": appId },
+        author: { "@id": PERSON_ID },
+      },
+    ];
+  });
+
+/** Home page: the website, its author and the author's projects with their MCP servers */
 export const homeJsonLd = (lang: Lang, data: Information) => ({
   "@context": "https://schema.org",
   "@graph": [
@@ -113,6 +156,7 @@ export const homeJsonLd = (lang: Lang, data: Information) => ({
       publisher: { "@id": PERSON_ID },
     },
     person(data),
+    ...projectNodes(lang),
   ],
 });
 

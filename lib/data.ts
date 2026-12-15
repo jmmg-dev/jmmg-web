@@ -78,13 +78,14 @@ export const technicalSkillGroups = [
       { name: "MCP", level: 85 },
       { name: "Prompt Engineering", level: 90 },
       { name: "Skill Creation", level: 85 },
+      { name: "Agent Creation", level: 85 },
     ],
   },
   {
     id: "skillsGroupDoc",
     skills: [
       { name: "Confluence", level: 90 },
-      { name: "Excalidraw", level: 92 },
+      { name: "Documentation-Driven AI", level: 92 },
       { name: "PlantUML", level: 91 },
     ],
   },

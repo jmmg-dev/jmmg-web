@@ -180,7 +180,8 @@
     "discover": "Descubrir",
     "showcase": "Proyectos destacados",
     "pause": "Pausar",
-    "play": "Reproducir"
+    "play": "Reproducir",
+    "mcpInstall": "Cómo conectarlo"
   },
   "hero": {
     "label": "Presentación",

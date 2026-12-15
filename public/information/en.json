@@ -180,7 +180,8 @@
     "discover": "Discover",
     "showcase": "Featured projects",
     "pause": "Pause",
-    "play": "Play"
+    "play": "Play",
+    "mcpInstall": "How to connect it"
   },
   "hero": {
     "label": "Introduction",

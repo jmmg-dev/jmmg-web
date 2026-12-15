@@ -51,15 +51,21 @@ export const PROJECTS = [
     screens: [
       { path: '' },
       { path: '/operators/combination' },
-      { path: '/operators/combination/combineLatest' },
       {
-        // El playground con el código del ejemplo, ya ejecutado.
-        // El ejemplo emite durante ~5 s; se espera a que la consola esté completa.
+        // The example runs on load. The marble diagram is a moving window: marbles slide
+        // left and, when the example ends (~5 s), only the last ones are left. It is
+        // fullest ~4 s after starting (1.5 s settle + 2.5 s).
+        path: '/operators/combination/combineLatest',
+        actions: [{ wait: 2500 }],
+      },
+      {
+        // The playground with the example running, ~4 s after Run (0.7 s after the
+        // click + 3.3 s): the diagram is full and the console shows several emissions.
         path: '/operators/combination/combineLatest',
         actions: [
           { scrollTo: 'Interactive playground' },
           { click: 'Run' },
-          { wait: 5500 },
+          { wait: 3300 },
         ],
       },
     ],

@@ -130,6 +130,8 @@ export interface ProjectsLabels {
   showcase: string;
   pause: string;
   play: string;
+  /** Link to the MCP page of a project */
+  mcpInstall: string;
 }
 
 export interface HeroLabels {

@@ -3,6 +3,7 @@ import { Lang } from "@/models/enums";
 import type { ProjectsDict } from "@/models/types";
 import { ArrowUpRight, Github } from "lucide-react";
 import { ScreenCarousel } from "../screenCarousel/ScreenCarousel";
+import { ProjectMcpPanel } from "./ProjectMcpPanel";
 
 type ProjectCardProps = {
   project: Project;
@@ -159,6 +160,10 @@ export const ProjectCard = ({
           </div>
         </div>
       </div>
+
+      {project.mcp && (
+        <ProjectMcpPanel project={project} lang={lang} dict={dict} />
+      )}
     </section>
   );
 };

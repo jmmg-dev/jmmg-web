@@ -318,6 +318,20 @@ section {
   background: var(--p-surface);
 }
 
+/* MCP note under a project card (theme of each project) */
+.project-mcp {
+  background: color-mix(in srgb, var(--p-surface) 70%, transparent);
+  border: 1px solid var(--p-border);
+  border-radius: calc(var(--p-radius) * 1.25);
+}
+
+.project-mcp-icon {
+  background: var(--p-accent);
+  border-radius: var(--p-radius);
+  box-shadow: 0 10px 30px -10px var(--p-glow);
+  color: var(--p-accent-fg);
+}
+
 .project-btn:focus-visible,
 .project-link:focus-visible {
   outline: 2px solid var(--p-highlight);
