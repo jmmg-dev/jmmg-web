@@ -10,6 +10,7 @@
 //
 // Salida en public/images/projects/<id>/:
 //   en-desktop-screen-<n>.webp   pantallas del carrusel del navegador
+//   en-desktop-screen-<n>-800.webp  la misma pantalla a 800 px, que el navegador usa en móvil
 //   en-mobile-full.webp          página larga en móvil (scroll del teléfono)
 //   manifest.json                lo que lee lib/projects.ts
 //
@@ -218,6 +219,9 @@ async function previousUrl(project, dir) {
 // Width the captures are saved at: twice the largest size the portfolio shows them at
 // (browser window ~780 px, phone ~165 px), so they stay sharp on high-density screens
 const DESKTOP_WIDTH = 1600;
+// Smaller copy of each desktop screen for phones (~380 px wide on screen, x2): the browser
+// picks it through srcset, so phones download about a third of the weight
+const DESKTOP_SMALL_WIDTH = 800;
 const MOBILE_WIDTH = 400;
 const toWebp = (buffer, file, width) =>
   sharp(buffer).resize({ width, withoutEnlargement: true }).webp({ quality: 82 }).toFile(file);
@@ -264,9 +268,17 @@ try {
       for (const action of screen.actions ?? []) await runAction(page, action, `${project.id} pantalla ${n}`);
       await tidy(page);
       const file = `${LANG}-desktop-screen-${n}.webp`;
-      await toWebp(await page.screenshot(), path.join(dir, file), DESKTOP_WIDTH);
-      manifest.screens.push({ path: screen.path, image: `/images/projects/${project.id}/${file}` });
+      const fileSmall = `${LANG}-desktop-screen-${n}-${DESKTOP_SMALL_WIDTH}.webp`;
+      const shot = await page.screenshot();
+      await toWebp(shot, path.join(dir, file), DESKTOP_WIDTH);
+      await toWebp(shot, path.join(dir, fileSmall), DESKTOP_SMALL_WIDTH);
+      manifest.screens.push({
+        path: screen.path,
+        image: `/images/projects/${project.id}/${file}`,
+        imageSmall: `/images/projects/${project.id}/${fileSmall}`,
+      });
       written.push(path.join('public', 'images', 'projects', project.id, file));
+      written.push(path.join('public', 'images', 'projects', project.id, fileSmall));
       await page.close();
     }
     await desktop.close();

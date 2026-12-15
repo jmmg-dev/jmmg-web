@@ -99,6 +99,10 @@ export const ScreenCarousel = ({
           <img
             key={screen.image}
             src={screen.image}
+            // 800 px for phones, 1600 px for desktop and high-density phones: the browser
+            // picks the smallest one that stays sharp at the shown size (`sizes`)
+            srcSet={`${screen.imageSmall} 800w, ${screen.image} 1600w`}
+            sizes="(min-width: 1024px) 740px, calc(100vw - 2rem)"
             alt={i === active ? `${alt} · ${host}${screen.path || "/"}` : ""}
             aria-hidden={i !== active}
             loading={eager && i === 0 ? "eager" : "lazy"}

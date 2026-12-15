@@ -5,19 +5,23 @@
   "screens": [
     {
       "path": "",
-      "image": "/images/projects/playrxjs/en-desktop-screen-1.webp"
+      "image": "/images/projects/playrxjs/en-desktop-screen-1.webp",
+      "imageSmall": "/images/projects/playrxjs/en-desktop-screen-1-800.webp"
     },
     {
       "path": "/operators/combination",
-      "image": "/images/projects/playrxjs/en-desktop-screen-2.webp"
+      "image": "/images/projects/playrxjs/en-desktop-screen-2.webp",
+      "imageSmall": "/images/projects/playrxjs/en-desktop-screen-2-800.webp"
     },
     {
       "path": "/operators/combination/combineLatest",
-      "image": "/images/projects/playrxjs/en-desktop-screen-3.webp"
+      "image": "/images/projects/playrxjs/en-desktop-screen-3.webp",
+      "imageSmall": "/images/projects/playrxjs/en-desktop-screen-3-800.webp"
     },
     {
       "path": "/operators/combination/combineLatest",
-      "image": "/images/projects/playrxjs/en-desktop-screen-4.webp"
+      "image": "/images/projects/playrxjs/en-desktop-screen-4.webp",
+      "imageSmall": "/images/projects/playrxjs/en-desktop-screen-4-800.webp"
     }
   ],
   "mobile": "/images/projects/playrxjs/en-mobile-full.webp"

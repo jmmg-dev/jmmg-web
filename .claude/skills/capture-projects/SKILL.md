@@ -16,7 +16,7 @@ Playwright y comprueba que salen con datos de ejemplo, no vacías.
 |---|---|
 | `.claude/skills/capture-projects/projects.config.mjs` | Qué pantallas se capturan de cada proyecto y qué acciones se hacen antes (pulsar **Example**, hacer scroll al código, pulsar **Run**…). **Es lo único que se edita para cambiar las capturas.** |
 | `.claude/skills/capture-projects/scripts/capture.mjs` | El script. No hace falta tocarlo. |
-| `public/images/projects/<id>/` | Salida: `en-desktop-screen-<n>.webp`, `en-mobile-full.webp` y `manifest.json`. |
+| `public/images/projects/<id>/` | Salida: `en-desktop-screen-<n>.webp` (1600 px), `en-desktop-screen-<n>-800.webp` (800 px, para móvil), `en-mobile-full.webp` y `manifest.json`. |
 | `lib/projects.ts` | Textos y tema visual de cada proyecto. Lee de `manifest.json` las pantallas, el móvil y la URL pública, así que **no hay que tocarlo al cambiar pantallas ni al activar un dominio**, solo al añadir un proyecto nuevo. |
 
 ## Procedimiento

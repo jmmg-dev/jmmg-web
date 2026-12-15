@@ -41,7 +41,10 @@ export interface ProjectTheme {
 export interface ProjectScreen {
   /** Path shown in the browser's address bar. */
   path: string;
+  /** 1600 px wide: desktop and high-density phones. */
   image: string;
+  /** 800 px wide: phones and small screens, chosen by the browser through srcset. */
+  imageSmall: string;
 }
 
 export interface ProjectLogo {
