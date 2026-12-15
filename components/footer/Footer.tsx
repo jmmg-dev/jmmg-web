@@ -2,7 +2,7 @@ import { GITHUB_ORG } from "@/lib/constants";
 import { PROJECTS } from "@/lib/projects";
 import { Lang } from "@/models/enums";
 import type { Information } from "@/models/interfaces";
-import { ArrowRight, ArrowUpRight, Github, Linkedin } from "lucide-react";
+import { ArrowUpRight, Github, Linkedin, Route } from "lucide-react";
 import Link from "next/link";
 
 /** Footer: brand and tagline, my websites, contact links and copyright. */
@@ -24,7 +24,7 @@ export const Footer = ({ lang, data }: { lang: Lang; data: Information }) => {
     {
       href: `/${lang}/cv`,
       label: data.hero.cv,
-      icon: ArrowRight,
+      icon: Route,
       external: false,
     },
   ];

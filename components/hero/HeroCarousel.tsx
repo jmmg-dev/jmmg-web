@@ -4,7 +4,6 @@ import { PROJECTS } from "@/lib/projects";
 import { Lang } from "@/models/enums";
 import type { HeroDict } from "@/models/types";
 import {
-  ArrowRight,
   Github,
   Heart,
   Linkedin,
@@ -774,7 +773,7 @@ export const HeroCarousel = ({
                 {/* Same content as the "View my CV" button in the projects section */}
                 <Link href={`/${lang}/cv`} className="hero-btn group">
                   {dict.cv}
-                  <ArrowRight
+                  <Route
                     aria-hidden
                     className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
                   />

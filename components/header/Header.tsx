@@ -54,7 +54,7 @@ const Header = ({
   const supportHref =
     page === "projects" ? `#${SUPPORT_ID}` : `/${selectedLang}#${SUPPORT_ID}`;
   const router = useRouter();
-  const { theme, toggleTheme } = useTheme();
+  const { toggleTheme } = useTheme();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("information");
   const [isScrolled, setIsScrolled] = useState(false);
@@ -169,7 +169,7 @@ const Header = ({
               onSelect={handlerLanguage}
             />
 
-            <ThemeToggle theme={theme} onToggle={toggleTheme} />
+            <ThemeToggle onToggle={toggleTheme} />
 
             {/* Heart to the donations section, on every screen size (only the mobile menu button goes after it) */}
             <Link

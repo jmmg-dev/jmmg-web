@@ -11,14 +11,19 @@ type ThemeContextType = {
 
 const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 
-export const ThemeProvider = ({
-  children,
-  initialTheme,
-}: {
-  children: ReactNode;
-  initialTheme: Theme;
-}) => {
-  const [theme, setThemeState] = useState<Theme>(initialTheme);
+/**
+ * Current theme, read from <html>: the script in RootDocument has already applied the "theme"
+ * cookie before React starts. On the server (static HTML) it is always dark.
+ * Before: the server read the cookie and passed it here as `initialTheme`.
+ */
+const readTheme = (): Theme =>
+  typeof document !== "undefined" &&
+  document.documentElement.classList.contains(Theme.light)
+    ? Theme.light
+    : Theme.dark;
+
+export const ThemeProvider = ({ children }: { children: ReactNode }) => {
+  const [theme, setThemeState] = useState<Theme>(readTheme);
 
   const setTheme = (newTheme: Theme) => {
     setThemeState(newTheme);
@@ -27,13 +32,16 @@ export const ThemeProvider = ({
     const maxAge = 60 * 60 * 24 * 365;
     document.cookie = `theme=${newTheme}; max-age=${maxAge}; path=/; SameSite=Lax`;
 
-    // Apply the theme to the DOM immediately
-    document.documentElement.className = newTheme;
-    document.documentElement.style.colorScheme = newTheme;
+    // Apply the theme to the DOM immediately. Only the theme class changes: replacing the whole
+    // className (as before) also removed the font variable classes from <html>.
+    const root = document.documentElement;
+    root.classList.remove(Theme.light, Theme.dark);
+    root.classList.add(newTheme);
+    root.style.colorScheme = newTheme;
   };
 
   const toggleTheme = () => {
-    setTheme(theme === Theme.dark ? Theme.light : Theme.dark);
+    setTheme(readTheme() === Theme.dark ? Theme.light : Theme.dark);
   };
 
   return (
